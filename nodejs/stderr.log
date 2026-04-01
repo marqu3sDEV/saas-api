@@ -1,0 +1,663 @@
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+node:internal/modules/cjs/loader:1368
+  throw err;
+  ^
+
+Error: Cannot find module './app'
+Require stack:
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js
+- /home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1365:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1021:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1026:22)
+    at Module._load (node:internal/modules/cjs/loader:1175:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js:2:13)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/config/database.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/routes/auth.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js',
+    '/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v22.18.0
+/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7
+app.use('/api/clients', clientRoutes);
+^
+
+ReferenceError: Cannot access 'app' before initialization
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Module._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js:2:13)
+
+Node.js v22.18.0
+/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7
+app.use('/api/clients', clientRoutes);
+^
+
+ReferenceError: Cannot access 'app' before initialization
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Module._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js:2:13)
+
+Node.js v22.18.0
+/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7
+app.use('/api/clients', clientRoutes);
+^
+
+ReferenceError: Cannot access 'app' before initialization
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Module._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js:2:13)
+
+Node.js v22.18.0
+/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7
+app.use('/api/clients', clientRoutes);
+^
+
+ReferenceError: Cannot access 'app' before initialization
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Module._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js:2:13)
+
+Node.js v22.18.0
+/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7
+app.use('/api/clients', clientRoutes);
+^
+
+ReferenceError: Cannot access 'app' before initialization
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Module._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js:2:13)
+
+Node.js v22.18.0
+/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7
+app.use('/api/clients', clientRoutes);
+^
+
+ReferenceError: Cannot access 'app' before initialization
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Module._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js:2:13)
+
+Node.js v22.18.0
+/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7
+app.use('/api/clients', clientRoutes);
+^
+
+ReferenceError: Cannot access 'app' before initialization
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/app.js:7:1)
+    at Module._compile (node:internal/modules/cjs/loader:1688:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1820:10)
+    at Module.load (node:internal/modules/cjs/loader:1423:32)
+    at Module._load (node:internal/modules/cjs/loader:1246:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1445:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/home/u271380387/domains/apigestaomei.rmassessorias.com.br/nodejs/server.js:2:13)
+
+Node.js v22.18.0
